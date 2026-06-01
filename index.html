@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Mobile-first, portrait. Lock the viewport so the canvas fills the device. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#0d1117" />
+  <title>Lane Defense</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game"></canvas>
+    <!-- Game-over overlay, hidden until the Core dies. -->
+    <div id="gameover" class="hidden">
+      <div class="panel">
+        <h1>CORE BREACHED</h1>
+        <p id="final-score">Enemies stopped: 0</p>
+        <button id="restart">RESTART</button>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

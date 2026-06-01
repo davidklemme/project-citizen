@@ -1,0 +1,9 @@
+{
+  "name": "project-citizen",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mobile-first portrait lane-defense prototype (HTML5 Canvas).",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

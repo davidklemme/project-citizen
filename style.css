@@ -1,0 +1,93 @@
+:root {
+  --bg: #0d1117;
+  --panel: #161b22;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background: #000;
+  overflow: hidden;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  touch-action: none; /* prevent scroll/zoom from eating taps */
+}
+
+/* Stage is a portrait box centred on the page. On a phone it fills the
+   screen; on desktop it shows a phone-shaped frame. */
+#stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  background: var(--bg);
+  display: flex;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#gameover {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(2px);
+}
+
+.panel {
+  background: var(--panel);
+  border: 2px solid #f85149;
+  border-radius: 14px;
+  padding: 28px 32px;
+  text-align: center;
+  color: #e6edf3;
+}
+
+.panel h1 {
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: #f85149;
+  margin-bottom: 12px;
+}
+
+.panel p {
+  font-size: 15px;
+  margin-bottom: 20px;
+  color: #9da7b3;
+}
+
+#restart {
+  background: #238636;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+#restart:active {
+  background: #2ea043;
+}
